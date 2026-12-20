@@ -4,7 +4,7 @@ const services = [
   {
     n: "01",
     title: "Les entrées",
-    src: "/images/entrée.jpg",
+    src: "/images/entree.webp",
     alt: "Entrées grillées au brasero",
     description:
       "Légumes de saison saisis, tartares au couteau, bouchées fumées et marinades parfumées.",
@@ -12,7 +12,7 @@ const services = [
   {
     n: "02",
     title: "Les plats",
-    src: "/images/plat.jpg",
+    src: "/images/plat.webp",
     alt: "Pièce de charolais grillée à la flamme",
     description:
       "Pièces de charolais, volailles et poissons cuits à la flamme, tranchés devant vos convives.",
@@ -48,6 +48,7 @@ export function Services() {
                   src={service.src}
                   alt={service.alt}
                   fill
+                  sizes="(max-width: 640px) 100vw, 33vw"
                   className="object-cover"
                 />
               ) : (

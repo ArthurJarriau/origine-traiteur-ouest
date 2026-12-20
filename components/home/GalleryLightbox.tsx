@@ -4,11 +4,11 @@ import Image from "next/image";
 import { useState, useEffect, useCallback } from "react";
 
 const tiles = [
-  { src: "/images/accueil-brasero.png", alt: "Brasero en action" },
-  { src: "/images/entrée.jpg", alt: "Entrées grillées" },
-  { src: "/images/galerie-presta.jpg", alt: "Prestation traiteur" },
-  { src: "/images/galerie-pieces-boeuf.jpg", alt: "Pièces de bœuf" },
-  { src: "/images/plat.jpg", alt: "Plat au brasero" },
+  { src: "/images/accueil-brasero.webp", alt: "Brasero en action" },
+  { src: "/images/entree.webp", alt: "Entrées grillées" },
+  { src: "/images/galerie-presta.webp", alt: "Prestation traiteur" },
+  { src: "/images/galerie-pieces-boeuf.webp", alt: "Pièces de bœuf" },
+  { src: "/images/plat.webp", alt: "Plat au brasero" },
 ];
 
 export function GalleryLightbox() {
@@ -52,6 +52,7 @@ export function GalleryLightbox() {
               src={tile.src}
               alt={tile.alt}
               fill
+              sizes="(max-width: 640px) 50vw, 25vw"
               className="object-cover transition-transform duration-300 group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-brown-900/0 transition-colors duration-300 group-hover:bg-brown-900/20" />

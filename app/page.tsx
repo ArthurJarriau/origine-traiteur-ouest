@@ -30,7 +30,7 @@ const jsonLd = {
       url: BASE_URL,
       telephone: "+33612345678",
       email: "contact@origine-ouest.fr",
-      image: `${BASE_URL}/images/accueil-brasero.png`,
+      image: `${BASE_URL}/images/accueil-brasero.webp`,
       priceRange: "€€",
       servesCuisine: ["Française", "Grillades", "Cuisine au feu de bois"],
       areaServed: [

@@ -60,7 +60,9 @@ export const metadata: Metadata = {
       "Cuisine minute au feu de bois pour vos mariages, anniversaires et réceptions. Traiteur brasero à domicile dans tout le Grand Ouest. Devis gratuit et sans engagement.",
     images: [
       {
-        url: "/images/accueil-brasero.png",
+        url: "/images/accueil-brasero.webp",
+        width: 1200,
+        height: 630,
         alt: "Origine Traiteur Ouest — Brasero à domicile",
       },
     ],
@@ -70,7 +72,7 @@ export const metadata: Metadata = {
     title: "Origine Traiteur Ouest — Traiteur Brasero à Domicile",
     description:
       "Cuisine minute au feu de bois pour vos mariages, anniversaires et réceptions dans le Grand Ouest.",
-    images: ["/images/accueil-brasero.png"],
+    images: ["/images/accueil-brasero.webp"],
   },
   robots: {
     index: true,
@@ -85,11 +87,8 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
   },
-  verification: {
-    google: "À_REMPLACER_PAR_VOTRE_CODE_GOOGLE_SEARCH_CONSOLE",
-  },
+  // verification: { google: "VOTRE_CODE_SEARCH_CONSOLE" }, // à activer après vérification du domaine
 };
 
 export default function RootLayout({

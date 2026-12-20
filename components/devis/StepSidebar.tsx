@@ -1,12 +1,24 @@
-import { STEP_LABELS } from "@/lib/devis";
+import { STEP_LABELS, DevisState, isStepValid } from "@/lib/devis";
 
 export function StepSidebar({
   step,
+  state,
   onGoToStep,
 }: {
   step: number;
+  state: DevisState;
   onGoToStep: (step: number) => void;
 }) {
+  // Calcule jusqu'à quelle étape l'utilisateur peut naviguer
+  function maxReachableStep(): number {
+    let max = 1;
+    for (let s = 1; s <= STEP_LABELS.length; s++) {
+      max = s;
+      if (!isStepValid({ ...state, step: s })) break;
+    }
+    return max;
+  }
+  const reachable = maxReachableStep();
   return (
     <aside className="border-r border-brown-900/10 py-[54px] pr-11 pb-[54px]">
       <div className="mb-3 text-xs font-semibold tracking-[0.26em] text-orange uppercase">
@@ -20,11 +32,12 @@ export function StepSidebar({
           const n = i + 1;
           const isActive = n === step;
           const isDone = n < step;
+          const isLocked = n > reachable;
           return (
             <div
               key={label}
-              onClick={() => onGoToStep(n)}
-              className="flex cursor-pointer items-center gap-[14px] rounded-[4px] px-3 py-[11px] transition-colors duration-200"
+              onClick={() => !isLocked && onGoToStep(n)}
+              className={`flex items-center gap-[14px] rounded-[4px] px-3 py-[11px] transition-colors duration-200 ${isLocked ? "cursor-not-allowed opacity-40" : "cursor-pointer"}`}
               style={{
                 backgroundColor: isActive ? "rgba(181,86,47,.09)" : "transparent",
               }}

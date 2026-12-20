@@ -40,9 +40,10 @@ export function Hero() {
         <div className="relative">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[3px] shadow-[0_30px_60px_-30px_rgba(34,28,24,0.5)]">
             <Image
-              src="/images/accueil-brasero.png"
+              src="/images/accueil-brasero.webp"
               alt="Brasero — viande grillée à la flamme"
               fill
+              sizes="(max-width: 768px) 100vw, 50vw"
               className="object-cover"
               priority
             />

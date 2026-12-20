@@ -76,7 +76,7 @@ export function DevisForm() {
       <MiniHeader />
       <div className="flex justify-center px-6 sm:px-10">
         <div className="grid w-full max-w-[1080px] grid-cols-1 md:grid-cols-[300px_1fr] md:[min-height:calc(100vh-79px)]">
-          <StepSidebar step={state.step} onGoToStep={goToStep} />
+          <StepSidebar step={state.step} state={state} onGoToStep={goToStep} />
 
           <section className="flex flex-col py-[54px] pb-[54px] md:pl-12">
             <ProgressBar step={state.step} />
