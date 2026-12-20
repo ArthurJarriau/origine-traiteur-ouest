@@ -88,7 +88,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/favicon.ico",
   },
-  // verification: { google: "VOTRE_CODE_SEARCH_CONSOLE" }, // à activer après vérification du domaine
+  verification: {
+    google: "S2K1zZmHlPaKZqYFOPMIagb7ZJjFJzfeVRbrTYzZM2Y4",
+  },
 };
 
 export default function RootLayout({
